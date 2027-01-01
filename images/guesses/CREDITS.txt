@@ -1,0 +1,4 @@
+149 street photos from Mapillary, taken from the test set of OpenStreetView-5M (huggingface.co/datasets/osv5m/osv5m).
+Licence: CC BY-SA 4.0. Each photographer's name is shown on the page and kept in ../../3d-source/guesses.json ("by", with the Mapillary photo id).
+The photos were made smaller. The guesses are real output of the final pipeline in github.com/Yadhu049/geoguessr (submit_test_set_2.py, w = 0.70).
+The photos were chosen before running the model: one clear photo near each of 149 spots around the world. None were swapped afterwards. One spot (Libya) was left out because its photos had wrong locations.

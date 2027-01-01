@@ -1,0 +1,11 @@
+{
+  "name": "portfolio",
+  "private": true,
+  "scripts": {
+    "build": "esbuild 3d-source/bold.src.js --bundle --minify --loader:.jpg=dataurl --loader:.svg=text --outfile=bold.js && esbuild 3d-source/earth-maps.src.js --bundle --minify --loader:.jpg=dataurl --outfile=earth-maps.js"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "three": "0.188.0"
+  }
+}

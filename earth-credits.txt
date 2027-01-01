@@ -1,0 +1,2 @@
+Earth pictures: Solar System Scope (https://www.solarsystemscope.com/textures/), CC BY 4.0.
+Merged and resized versions from the three.js examples; resized again and recompressed here.
